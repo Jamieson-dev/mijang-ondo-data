@@ -1,0 +1,39 @@
+# 모두에게 보이는 저장소다. 앱이 읽는 결과 파일과 안내 페이지만 올린다
+
+# 비밀정보는 GitHub Secrets에만 둔다
+.env*
+*.env
+.netrc
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+client_secret*.json
+*credentials*.json
+*service-account*.json
+.claude/settings.local.json
+
+# 애플 인증서와 서명 파일
+*.p8
+*.p12
+*.pfx
+*.cer
+*.certSigningRequest
+*.mobileprovision
+*.provisionprofile
+*.keychain
+*.keychain-db
+*.xcarchive
+*.ipa
+
+# 계산 코드와 종가 기록은 비공개 저장소에만 둔다
+/job/
+*.mjs
+*.c
+/data/closes.json
+/data/inputs.json
+/data/leader.json
+/data/shares.json
+/data/status.json
+
+.DS_Store
